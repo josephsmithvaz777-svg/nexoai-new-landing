@@ -1,0 +1,116 @@
+---
+---
+<section id="faq" class="py-24 bg-[#0B0F19] relative border-t border-white/5">
+  <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+    <div class="text-center space-y-4 reveal-faq">
+      <h2 class="text-3xl sm:text-4xl font-bold tracking-tight text-white">Preguntas frecuentes</h2>
+      <p class="text-lg text-slate-400">
+        Respuestas a las dudas más comunes sobre NexoAI, onboarding y nuestras funciones de IA.
+      </p>
+    </div>
+
+    <div class="space-y-4">
+      <!-- FAQ item -->
+      <div class="glass-card rounded-2xl p-6 space-y-2 faq-item opacity-0 translate-y-8">
+        <p class="text-lg font-semibold tracking-tight text-white">
+          ¿Cuánto tiempo se tarda en poner en marcha NexoAI?
+        </p>
+        <p class="text-base text-slate-400">
+          La mayoría de equipos lanza su primer chatbot, landing y pipeline de CRM en pocos días. Nuestro
+          onboarding guiado y plantillas aceleran el proceso, con opción de setup asistido en los planes Growth y
+          Scale.
+        </p>
+      </div>
+
+      <div class="glass-card rounded-2xl p-6 space-y-2 faq-item opacity-0 translate-y-8">
+        <p class="text-lg font-semibold tracking-tight text-white">
+          ¿Necesito conocimientos técnicos o desarrolladores?
+        </p>
+        <p class="text-base text-slate-400">
+          No. NexoAI está pensado para equipos no técnicos. Los chatbots, páginas y automatizaciones se crean de
+          forma visual. Los desarrolladores pueden extender la plataforma vía API cuando lo necesites.
+        </p>
+      </div>
+
+      <div class="glass-card rounded-2xl p-6 space-y-2 faq-item opacity-0 translate-y-8">
+        <p class="text-lg font-semibold tracking-tight text-white">
+          ¿Cómo se mantiene la IA alineada con el tono de mi marca?
+        </p>
+        <p class="text-base text-slate-400">
+          Defines el tono, las guías y el material de referencia (tu web, documentación y campañas). NexoAI usa
+          esta información para generar respuestas y creatividades coherentes con tu marca.
+        </p>
+      </div>
+
+      <div class="glass-card rounded-2xl p-6 space-y-2 faq-item opacity-0 translate-y-8">
+        <p class="text-lg font-semibold tracking-tight text-white">
+          ¿Puede NexoAI integrarse con mis herramientas actuales?
+        </p>
+        <p class="text-base text-slate-400">
+          Sí. Nos integramos con los principales proveedores de email, calendarios y plataformas de mensajería,
+          además de ofrecer APIs y webhooks para integraciones personalizadas.
+        </p>
+      </div>
+
+      <div class="glass-card rounded-2xl p-6 space-y-2 faq-item opacity-0 translate-y-8">
+        <p class="text-lg font-semibold tracking-tight text-white">
+          ¿Qué soporte y onboarding ofrecen?
+        </p>
+        <p class="text-base text-slate-400">
+          Todos los planes incluyen soporte por email y una biblioteca de tutoriales. Growth y Scale añaden
+          sesiones en vivo, revisiones estratégicas y soporte prioritario, con customer success dedicado en Scale.
+        </p>
+      </div>
+    </div>
+
+    <div class="text-center space-y-4 reveal-faq-cta opacity-0 translate-y-8">
+      <p class="text-base text-slate-400">
+        ¿Sigues con dudas sobre si NexoAI es para ti?
+      </p>
+      <a href="#contact" class="btn-primary inline-flex items-center justify-center rounded-full text-sm font-bold tracking-wide px-6 py-3 text-white">
+        Pregúntanos lo que quieras
+      </a>
+    </div>
+  </div>
+</section>
+
+<script>
+  import { gsap } from "gsap";
+  import { ScrollTrigger } from "gsap/ScrollTrigger";
+  
+  gsap.registerPlugin(ScrollTrigger);
+  
+  gsap.from(".reveal-faq", {
+    scrollTrigger: {
+      trigger: "#faq",
+      start: "top 80%",
+    },
+    y: 30,
+    opacity: 0,
+    duration: 1,
+    ease: "power3.out"
+  });
+
+  gsap.to(".faq-item", {
+    scrollTrigger: {
+      trigger: "#faq",
+      start: "top 75%",
+    },
+    y: 0,
+    opacity: 1,
+    duration: 0.6,
+    stagger: 0.1,
+    ease: "power3.out"
+  });
+
+  gsap.to(".reveal-faq-cta", {
+    scrollTrigger: {
+      trigger: ".reveal-faq-cta",
+      start: "top 90%",
+    },
+    y: 0,
+    opacity: 1,
+    duration: 0.8,
+    ease: "power3.out"
+  });
+</script>

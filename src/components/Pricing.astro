@@ -1,0 +1,119 @@
+---
+---
+<section id="pricing" class="py-24 bg-[#0B0F19] relative border-t border-white/5">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+    <div class="text-center space-y-4 reveal-pricing">
+      <h2 class="text-3xl sm:text-4xl font-bold tracking-tight text-white">Planes de servicio</h2>
+      <p class="text-lg max-w-2xl mx-auto text-slate-400">
+        Empieza pequeño y escala a medida que crecen tu equipo y tus automatizaciones. Todos los planes incluyen
+        CRM, chatbots y analítica.
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-8 items-stretch">
+      <!-- Starter -->
+      <div class="glass-card rounded-3xl p-8 flex flex-col pricing-card opacity-0 translate-y-8">
+        <div class="space-y-2">
+          <p class="text-lg font-semibold tracking-tight text-white">Starter</p>
+          <p class="text-base text-slate-400">Para fundadores y equipos pequeños probando flujos con IA.</p>
+          <p class="text-4xl font-bold tracking-tight mt-4 text-white">
+            $39<span class="text-base font-medium text-slate-500"> /mes</span>
+          </p>
+        </div>
+        <ul class="mt-8 space-y-3 text-sm flex-1 text-slate-300">
+          <li class="flex items-center gap-2"><span class="text-indigo-400">✓</span> Hasta 2 usuarios</li>
+          <li class="flex items-center gap-2"><span class="text-indigo-400">✓</span> 1 pipeline y CRM básico</li>
+        </ul>
+        <button class="mt-8 w-full inline-flex items-center justify-center rounded-full border border-white/10 px-4 py-3 text-sm font-bold transition-colors text-white hover:bg-white/10">
+          Elegir Starter
+        </button>
+      </div>
+
+      <!-- Growth (featured) -->
+      <div class="glass-card rounded-3xl p-8 flex flex-col relative border-indigo-500/50 bg-indigo-500/5 pricing-card opacity-0 translate-y-8">
+        <span class="absolute -top-3 right-6 inline-flex items-center rounded-full bg-gradient-to-r from-indigo-500 to-violet-500 text-xs font-bold tracking-wide px-3 py-1 text-white shadow-lg">
+          Más popular
+        </span>
+        <div class="space-y-2">
+          <p class="text-lg font-semibold tracking-tight text-white">Growth</p>
+          <p class="text-base text-slate-300">Para equipos listos para escalar adquisición y automatización.</p>
+          <p class="text-4xl font-bold tracking-tight mt-4 text-white">
+            $99<span class="text-base font-medium text-slate-500"> /mes</span>
+          </p>
+        </div>
+        <ul class="mt-8 space-y-3 text-sm flex-1 text-slate-300">
+          <li class="flex items-center gap-2"><span class="text-indigo-400">✓</span> Hasta 10 usuarios</li>
+          <li class="flex items-center gap-2"><span class="text-indigo-400">✓</span> Múltiples pipelines y CRM avanzado</li>
+        </ul>
+        <button class="mt-8 w-full btn-primary inline-flex items-center justify-center rounded-full text-sm font-bold tracking-wide px-4 py-3 text-white">
+          Elegir Growth
+        </button>
+      </div>
+
+      <!-- Scale -->
+      <div class="glass-card rounded-3xl p-8 flex flex-col pricing-card opacity-0 translate-y-8">
+        <div class="space-y-2">
+          <p class="text-lg font-semibold tracking-tight text-white">Scale</p>
+          <p class="text-base text-slate-400">Para organizaciones con flujos a medida y soporte dedicado.</p>
+          <p class="text-4xl font-bold tracking-tight mt-4 text-white">
+            A medida
+          </p>
+        </div>
+        <ul class="mt-8 space-y-3 text-sm flex-1 text-slate-300">
+          <li class="flex items-center gap-2"><span class="text-indigo-400">✓</span> Usuarios ilimitados</li>
+          <li class="flex items-center gap-2"><span class="text-indigo-400">✓</span> Objetos personalizados y permisos avanzados</li>
+        </ul>
+        <a href="#contact" class="mt-8 w-full inline-flex items-center justify-center rounded-full border border-white/10 px-4 py-3 text-sm font-bold transition-colors text-white hover:bg-white/10">
+          Hablar con ventas
+        </a>
+      </div>
+    </div>
+
+    <div class="text-center text-sm text-slate-500 reveal-pricing-footer opacity-0 translate-y-8">
+      ¿Necesitas una implementación llave en mano? Ofrecemos paquetes de onboarding y servicios gestionados.
+      <a href="#contact" class="text-indigo-400 hover:text-indigo-300 underline underline-offset-4">Contáctanos</a>
+      para más detalles.
+    </div>
+  </div>
+</section>
+
+<script>
+  import { gsap } from "gsap";
+  import { ScrollTrigger } from "gsap/ScrollTrigger";
+  
+  gsap.registerPlugin(ScrollTrigger);
+  
+  gsap.from(".reveal-pricing", {
+    scrollTrigger: {
+      trigger: "#pricing",
+      start: "top 80%",
+    },
+    y: 30,
+    opacity: 0,
+    duration: 1,
+    ease: "power3.out"
+  });
+
+  gsap.to(".pricing-card", {
+    scrollTrigger: {
+      trigger: "#pricing",
+      start: "top 75%",
+    },
+    y: 0,
+    opacity: 1,
+    duration: 0.8,
+    stagger: 0.2,
+    ease: "power3.out"
+  });
+
+  gsap.to(".reveal-pricing-footer", {
+    scrollTrigger: {
+      trigger: ".reveal-pricing-footer",
+      start: "top 95%",
+    },
+    y: 0,
+    opacity: 1,
+    duration: 0.8,
+    ease: "power3.out"
+  });
+</script>

@@ -1,0 +1,93 @@
+---
+---
+<section id="why" class="py-24 bg-[#0B0F19] relative border-t border-white/5">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+    <div class="text-center space-y-4 reveal-why">
+      <h2 class="text-3xl sm:text-4xl font-bold tracking-tight text-white">¿Por qué elegir NexoAI?</h2>
+      <p class="text-lg max-w-2xl mx-auto text-slate-400">
+        Más allá de herramientas aisladas. NexoAI conecta datos, canales y automatización en un solo motor de
+        ingresos.
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div class="glass-card rounded-3xl p-6 space-y-3 why-card opacity-0 translate-y-8">
+        <p class="text-lg font-semibold tracking-tight text-white">Plataforma todo en uno</p>
+        <p class="text-base text-slate-400">
+          CRM, chat, webs, anuncios y analítica en el mismo lugar. Menos integraciones, más foco.
+        </p>
+      </div>
+      <div class="glass-card rounded-3xl p-6 space-y-3 why-card opacity-0 translate-y-8">
+        <p class="text-lg font-semibold tracking-tight text-white">IA en cada paso</p>
+        <p class="text-base text-slate-400">
+          Desde scoring de leads hasta copywriting, con recomendaciones donde más impacto tienen.
+        </p>
+      </div>
+      <div class="glass-card rounded-3xl p-6 space-y-3 why-card opacity-0 translate-y-8">
+        <p class="text-lg font-semibold tracking-tight text-white">Diseñado para equipos</p>
+        <p class="text-base text-slate-400">
+          Roles, aprobaciones, espacios compartidos y reportes para equipos de ventas, marketing y soporte.
+        </p>
+      </div>
+      <div class="glass-card rounded-3xl p-6 space-y-3 why-card opacity-0 translate-y-8">
+        <p class="text-lg font-semibold tracking-tight text-white">Onboarding y soporte</p>
+        <p class="text-base text-slate-400">
+          Puesta en marcha guiada, migraciones y sesiones de optimización incluidas en todos los planes.
+        </p>
+      </div>
+    </div>
+
+    <div class="glass-card flex flex-col md:flex-row items-center justify-between gap-6 rounded-3xl px-8 py-8 reveal-why-cta opacity-0 translate-y-8">
+      <div class="space-y-2">
+        <p class="text-xl font-bold tracking-tight text-white">¿Listo para ver NexoAI en acción?</p>
+        <p class="text-base text-slate-400">
+          Comparte tu web o embudo y te enviamos un roadmap de IA y el impacto esperado.
+        </p>
+      </div>
+      <a href="#contact" class="btn-primary inline-flex items-center justify-center rounded-full text-sm font-bold tracking-wide px-6 py-3 text-white whitespace-nowrap">
+        Solicitar demo personalizada
+      </a>
+    </div>
+  </div>
+</section>
+
+<script>
+  import { gsap } from "gsap";
+  import { ScrollTrigger } from "gsap/ScrollTrigger";
+  
+  gsap.registerPlugin(ScrollTrigger);
+  
+  gsap.from(".reveal-why", {
+    scrollTrigger: {
+      trigger: "#why",
+      start: "top 80%",
+    },
+    y: 30,
+    opacity: 0,
+    duration: 1,
+    ease: "power3.out"
+  });
+
+  gsap.to(".why-card", {
+    scrollTrigger: {
+      trigger: "#why",
+      start: "top 75%",
+    },
+    y: 0,
+    opacity: 1,
+    duration: 0.6,
+    stagger: 0.1,
+    ease: "power3.out"
+  });
+
+  gsap.to(".reveal-why-cta", {
+    scrollTrigger: {
+      trigger: ".reveal-why-cta",
+      start: "top 85%",
+    },
+    y: 0,
+    opacity: 1,
+    duration: 0.8,
+    ease: "power3.out"
+  });
+</script>

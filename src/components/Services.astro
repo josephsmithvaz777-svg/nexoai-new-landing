@@ -1,0 +1,85 @@
+---
+---
+<section id="services" class="py-24 bg-[#0B0F19] relative border-t border-white/5">
+  <div class="blob bg-sky-600/10 w-96 h-96 rounded-full bottom-0 left-0 blur-3xl"></div>
+
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+    <div class="text-center space-y-4 mb-16 reveal-services">
+      <h2 class="text-3xl sm:text-4xl font-bold tracking-tight text-white">
+        Más que software, <span class="text-gradient">una solución completa</span>
+      </h2>
+      <p class="text-lg max-w-2xl mx-auto text-slate-400">
+        Herramientas diseñadas para cada etapa de tu embudo de ventas.
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div class="glass-card rounded-3xl p-6 space-y-4 service-card opacity-0 translate-y-8">
+        <div class="h-10 w-10 rounded-lg bg-indigo-500/20 flex items-center justify-center text-indigo-400">
+          🌐
+        </div>
+        <h3 class="text-lg font-bold text-white">Landing Pages</h3>
+        <p class="text-sm text-slate-400">
+          Constructor visual de páginas de alta conversión optimizadas para móvil.
+        </p>
+      </div>
+      <div class="glass-card rounded-3xl p-6 space-y-4 service-card opacity-0 translate-y-8">
+        <div class="h-10 w-10 rounded-lg bg-violet-500/20 flex items-center justify-center text-violet-400">
+          📧
+        </div>
+        <h3 class="text-lg font-bold text-white">Email Marketing</h3>
+        <p class="text-sm text-slate-400">
+          Automatiza secuencias de correo basadas en el comportamiento del usuario.
+        </p>
+      </div>
+      <div class="glass-card rounded-3xl p-6 space-y-4 service-card opacity-0 translate-y-8">
+        <div class="h-10 w-10 rounded-lg bg-pink-500/20 flex items-center justify-center text-pink-400">
+          📅
+        </div>
+        <h3 class="text-lg font-bold text-white">Agendamiento</h3>
+        <p class="text-sm text-slate-400">
+          Calendarios integrados para que tus clientes reserven citas contigo.
+        </p>
+      </div>
+      <div class="glass-card rounded-3xl p-6 space-y-4 service-card opacity-0 translate-y-8">
+        <div class="h-10 w-10 rounded-lg bg-amber-500/20 flex items-center justify-center text-amber-400">
+          💳
+        </div>
+        <h3 class="text-lg font-bold text-white">Pagos</h3>
+        <p class="text-sm text-slate-400">
+          Crea enlaces de pago y gestiona facturas directamente desde el chat.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  import { gsap } from "gsap";
+  import { ScrollTrigger } from "gsap/ScrollTrigger";
+  
+  gsap.registerPlugin(ScrollTrigger);
+  
+  gsap.from(".reveal-services", {
+    scrollTrigger: {
+      trigger: "#services",
+      start: "top 80%",
+    },
+    y: 30,
+    opacity: 0,
+    duration: 1,
+    ease: "power3.out"
+  });
+
+  gsap.to(".service-card", {
+    scrollTrigger: {
+      trigger: "#services",
+      start: "top 75%",
+    },
+    y: 0,
+    opacity: 1,
+    duration: 0.6,
+    stagger: 0.1,
+    ease: "power3.out"
+  });
+</script>
